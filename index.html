@@ -27,16 +27,22 @@
 
 
 
-
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Atelier Folio — Archival notebooks, fountain pens, wax seals, and cotton paper goods." />
-  <title>Atelier Folio — Fine Stationery & Paper Goods</title>
+  <meta name="description" content="Himalaya Kagaj & Stationery — Handmade Nepali Lokta paper notebooks, school supplies, fountain pens, and office stationery in Butwal & Kathmandu." />
+  <title>Himalaya Kagaj — Fine Nepali Stationery & Lokta Paper</title>
+
+  <!-- Google Analytics 4 (Active) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVPJRBSM35"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RVPJRBSM35');
+  </script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,26 +52,16 @@
   <!-- jQuery CDN -->
   <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
-  <!-- Optional GA4 Placeholder (replace G-XXXXXXXXXX with your property Measurement ID) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVPJRBSM35"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-RVPJRBSM35');
-  </script>
- 
-
   <style>
     :root {
-      --bg-paper: #f7f3eb;
+      --bg-paper: #f8f4ec;
       --bg-surface: #fffdf9;
-      --bg-kraft: #e9dfd0;
+      --bg-kraft: #ede2d2;
       --ink-primary: #1f2933;
-      --ink-muted: #5c6670;
-      --accent-seal: #9e3b2b;
-      --accent-seal-hover: #7d2c1f;
-      --accent-forest: #2f4f46;
+      --ink-muted: #55606b;
+      --accent-crimson: #9e2a2b; /* Nepali Dhaka crimson */
+      --accent-crimson-hover: #7f2021;
+      --accent-navy: #1d3557;
       --accent-brass: #b08d57;
       --border-rule: #dfd5c5;
       --shadow-soft: 0 10px 30px rgba(31, 41, 51, 0.07);
@@ -126,10 +122,10 @@
 
     /* Announcement Strip */
     .announcement-bar {
-      background: var(--accent-forest);
-      color: #f7f3eb;
-      font-size: 0.82rem;
-      letter-spacing: 0.04em;
+      background: var(--accent-navy);
+      color: #f8f4ec;
+      font-size: 0.84rem;
+      letter-spacing: 0.03em;
       padding: 9px 16px;
       text-align: center;
       display: flex;
@@ -140,7 +136,7 @@
 
     .announcement-bar button {
       color: #e5cfa8;
-      font-size: 1rem;
+      font-size: 1.1rem;
       line-height: 1;
       padding: 0 6px;
     }
@@ -150,7 +146,7 @@
       position: sticky;
       top: 0;
       z-index: 900;
-      background: rgba(247, 243, 235, 0.92);
+      background: rgba(248, 244, 236, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-rule);
       transition: box-shadow var(--transition);
@@ -164,7 +160,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 74px;
+      height: 76px;
       gap: 20px;
     }
 
@@ -176,7 +172,7 @@
 
     .brand-name {
       font-family: var(--font-serif);
-      font-size: 1.85rem;
+      font-size: 1.9rem;
       font-weight: 700;
       letter-spacing: 0.02em;
       color: var(--ink-primary);
@@ -185,15 +181,15 @@
     .brand-tag {
       font-size: 0.68rem;
       text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--accent-brass);
-      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: var(--accent-crimson);
+      font-weight: 700;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 26px;
       list-style: none;
     }
 
@@ -213,7 +209,7 @@
       bottom: -2px;
       width: 0;
       height: 1.5px;
-      background: var(--accent-seal);
+      background: var(--accent-crimson);
       transition: width var(--transition);
     }
 
@@ -230,7 +226,7 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .icon-btn {
@@ -248,7 +244,7 @@
 
     .icon-btn:hover {
       transform: translateY(-1px);
-      border-color: var(--accent-brass);
+      border-color: var(--accent-crimson);
     }
 
     .cart-badge {
@@ -258,7 +254,7 @@
       min-width: 20px;
       height: 20px;
       border-radius: 999px;
-      background: var(--accent-seal);
+      background: var(--accent-crimson);
       color: #fff;
       font-size: 0.72rem;
       font-weight: 700;
@@ -275,13 +271,13 @@
 
     /* Hero Section */
     .hero {
-      padding: 64px 0 54px;
+      padding: 58px 0 48px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 42px;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 40px;
       align-items: center;
     }
 
@@ -292,39 +288,39 @@
       font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--accent-seal);
-      background: rgba(158, 59, 43, 0.09);
+      letter-spacing: 0.12em;
+      color: var(--accent-crimson);
+      background: rgba(158, 42, 43, 0.09);
       padding: 6px 14px;
       border-radius: 999px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero h1 {
       font-family: var(--font-serif);
-      font-size: clamp(2.6rem, 5vw, 4.1rem);
+      font-size: clamp(2.5rem, 4.8vw, 4rem);
       font-weight: 600;
-      line-height: 1.06;
-      margin-bottom: 18px;
+      line-height: 1.08;
+      margin-bottom: 16px;
     }
 
     .hero h1 em {
       font-style: italic;
-      color: var(--accent-forest);
+      color: var(--accent-crimson);
     }
 
     .hero p {
       color: var(--ink-muted);
-      font-size: 1.04rem;
-      max-width: 54ch;
-      margin-bottom: 28px;
+      font-size: 1.02rem;
+      max-width: 56ch;
+      margin-bottom: 26px;
     }
 
     .hero-cta {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
-      margin-bottom: 34px;
+      margin-bottom: 32px;
     }
 
     .btn {
@@ -340,12 +336,12 @@
     }
 
     .btn-primary {
-      background: var(--accent-seal);
+      background: var(--accent-crimson);
       color: #fff;
     }
 
     .btn-primary:hover {
-      background: var(--accent-seal-hover);
+      background: var(--accent-crimson-hover);
       transform: translateY(-2px);
       box-shadow: var(--shadow-soft);
     }
@@ -363,15 +359,16 @@
 
     .hero-stats {
       display: flex;
-      gap: 32px;
-      padding-top: 20px;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding-top: 18px;
       border-top: 1px solid var(--border-rule);
     }
 
     .hero-stats strong {
       display: block;
       font-family: var(--font-serif);
-      font-size: 1.8rem;
+      font-size: 1.75rem;
       color: var(--ink-primary);
     }
 
@@ -384,7 +381,7 @@
       background: var(--bg-surface);
       border: 1px solid var(--border-rule);
       border-radius: var(--radius-lg);
-      padding: 28px;
+      padding: 20px;
       box-shadow: var(--shadow-lift);
       position: relative;
       overflow: hidden;
@@ -394,51 +391,34 @@
       content: "";
       position: absolute;
       inset: 0 0 auto 0;
-      height: 6px;
-      background: linear-gradient(90deg, var(--accent-seal), var(--accent-brass), var(--accent-forest));
+      height: 5px;
+      background: linear-gradient(90deg, var(--accent-crimson), var(--accent-brass), var(--accent-navy));
     }
 
-    .desk-preview {
-      aspect-ratio: 4 / 3;
+    .hero-img-wrap {
       border-radius: var(--radius-md);
-      background:
-        linear-gradient(135deg, rgba(47, 79, 70, 0.14), rgba(176, 141, 87, 0.22)),
-        repeating-linear-gradient(
-          0deg,
-          transparent,
-          transparent 27px,
-          rgba(31, 41, 51, 0.07) 28px
-        );
-      background-color: #f2eadc;
-      border: 1px solid var(--border-rule);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      margin-bottom: 18px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      margin-bottom: 16px;
+      position: relative;
     }
 
-    .wax-seal {
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #be4d3a, #7b281b);
-      color: #f7ead7;
-      display: grid;
-      place-items: center;
-      font-family: var(--font-serif);
-      font-size: 1.4rem;
-      font-weight: 700;
-      box-shadow: 0 6px 16px rgba(123, 40, 27, 0.35);
-      align-self: flex-end;
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
-    .desk-quote {
-      font-family: var(--font-serif);
-      font-size: 1.55rem;
-      font-style: italic;
-      color: var(--ink-primary);
-      line-height: 1.25;
+    .hero-img-caption {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      background: rgba(29, 53, 87, 0.86);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
     }
 
     .swatch-row {
@@ -470,7 +450,7 @@
 
     /* Sections */
     section {
-      padding: 68px 0;
+      padding: 62px 0;
     }
 
     .section-head {
@@ -479,19 +459,19 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 18px;
-      margin-bottom: 34px;
+      margin-bottom: 30px;
     }
 
     .section-head h2 {
       font-family: var(--font-serif);
-      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      font-size: clamp(2rem, 3.6vw, 2.8rem);
       font-weight: 600;
       line-height: 1.1;
     }
 
     .section-head p {
       color: var(--ink-muted);
-      max-width: 48ch;
+      max-width: 52ch;
       font-size: 0.96rem;
     }
 
@@ -502,7 +482,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 14px;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
       padding: 14px 18px;
       background: var(--bg-surface);
       border: 1px solid var(--border-rule);
@@ -516,19 +496,18 @@
     }
 
     .filter-btn {
-      padding: 8px 16px;
+      padding: 8px 15px;
       border-radius: 999px;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       font-weight: 600;
       color: var(--ink-muted);
       background: var(--bg-paper);
-      border: 1px solid transparent;
       transition: all var(--transition);
     }
 
     .filter-btn:hover,
     .filter-btn.active {
-      background: var(--ink-primary);
+      background: var(--accent-navy);
       color: #fff;
     }
 
@@ -571,12 +550,22 @@
     }
 
     .product-thumb {
-      height: 210px;
-      display: grid;
-      place-items: center;
+      height: 215px;
       position: relative;
-      padding: 20px;
+      overflow: hidden;
       border-bottom: 1px solid var(--border-rule);
+      background: var(--bg-kraft);
+    }
+
+    .product-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .product-card:hover .product-thumb img {
+      transform: scale(1.06);
     }
 
     .product-badge {
@@ -589,15 +578,9 @@
       letter-spacing: 0.08em;
       padding: 4px 10px;
       border-radius: 999px;
-      background: var(--bg-surface);
+      background: rgba(255, 253, 249, 0.94);
       border: 1px solid var(--border-rule);
-    }
-
-    .product-glyph {
-      font-family: var(--font-serif);
-      font-size: 3.5rem;
-      color: var(--ink-primary);
-      opacity: 0.85;
+      color: var(--accent-crimson);
     }
 
     .product-body {
@@ -605,7 +588,7 @@
       display: flex;
       flex-direction: column;
       flex: 1;
-      gap: 10px;
+      gap: 8px;
     }
 
     .product-meta {
@@ -618,7 +601,7 @@
 
     .product-title {
       font-family: var(--font-serif);
-      font-size: 1.5rem;
+      font-size: 1.48rem;
       font-weight: 600;
       line-height: 1.15;
     }
@@ -641,6 +624,7 @@
     .price {
       font-weight: 700;
       font-size: 1.08rem;
+      color: var(--accent-navy);
     }
 
     .card-actions {
@@ -654,12 +638,12 @@
       border-radius: var(--radius-sm);
     }
 
-    /* Craft & Paper Guide */
+    /* Nepali Heritage / Craft Banner */
     .craft-banner {
       background: var(--bg-kraft);
       border: 1px solid var(--border-rule);
       border-radius: var(--radius-lg);
-      padding: 40px;
+      padding: 38px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 28px;
@@ -667,8 +651,9 @@
 
     .craft-item h3 {
       font-family: var(--font-serif);
-      font-size: 1.5rem;
+      font-size: 1.48rem;
       margin-bottom: 8px;
+      color: var(--accent-navy);
     }
 
     .craft-item p {
@@ -676,7 +661,28 @@
       color: var(--ink-muted);
     }
 
-    /* Paper Weight Interactive Lab */
+    /* Payment Badges */
+    .payment-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .pay-pill {
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1px solid var(--border-rule);
+      background: var(--bg-paper);
+    }
+
+    .pay-esewa { color: #2b8a3e; border-color: #b2f2bb; background: #ebfbee; }
+    .pay-khalti { color: #5c2d91; border-color: #d0bfff; background: #f3f0ff; }
+    .pay-cod { color: #8c4a12; border-color: #ffd8a8; background: #fff4e6; }
+
+    /* Interactive Paper Lab */
     .paper-lab {
       background: var(--bg-surface);
       border: 1px solid var(--border-rule);
@@ -717,7 +723,7 @@
 
     input[type="range"] {
       width: 100%;
-      accent-color: var(--accent-seal);
+      accent-color: var(--accent-crimson);
     }
 
     /* FAQ Accordion */
@@ -751,7 +757,7 @@
       font-size: 0.93rem;
     }
 
-    /* Contact / Newsletter */
+    /* Contact / Inquiry */
     .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1.15fr;
@@ -799,23 +805,22 @@
       margin-top: 12px;
       font-size: 0.9rem;
       font-weight: 600;
-      color: var(--accent-forest);
     }
 
     /* Footer */
     .site-footer {
-      background: var(--ink-primary);
-      color: #dfd5c5;
-      padding: 52px 0 28px;
-      margin-top: 40px;
+      background: var(--accent-navy);
+      color: #e4ddd0;
+      padding: 50px 0 28px;
+      margin-top: 38px;
     }
 
     .footer-grid {
       display: grid;
       grid-template-columns: 1.4fr 1fr 1fr 1fr;
       gap: 28px;
-      padding-bottom: 34px;
-      border-bottom: 1px solid rgba(223, 213, 197, 0.18);
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(228, 221, 208, 0.18);
     }
 
     .footer-grid h4 {
@@ -843,7 +848,7 @@
       justify-content: space-between;
       gap: 12px;
       font-size: 0.83rem;
-      color: rgba(223, 213, 197, 0.72);
+      color: rgba(228, 221, 208, 0.72);
     }
 
     /* Cart Drawer */
@@ -965,17 +970,31 @@
       background: var(--bg-surface);
       border-radius: var(--radius-lg);
       width: min(560px, 100%);
-      padding: 28px;
+      padding: 24px;
       border: 1px solid var(--border-rule);
       box-shadow: var(--shadow-lift);
       position: relative;
     }
 
+    .modal-img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      margin-bottom: 16px;
+    }
+
     .modal-close {
       position: absolute;
-      top: 16px;
-      right: 18px;
-      font-size: 1.4rem;
+      top: 14px;
+      right: 16px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.9);
+      font-size: 1.35rem;
+      display: grid;
+      place-items: center;
     }
 
     /* Toast */
@@ -1020,7 +1039,7 @@
       .nav-links {
         display: none;
         position: absolute;
-        top: 74px;
+        top: 76px;
         left: 0;
         right: 0;
         background: var(--bg-surface);
@@ -1044,7 +1063,7 @@
 
   <!-- Top Announcement -->
   <div class="announcement-bar" id="announcementBar">
-    <span>Complimentary shipping on stationery orders over $65 • Use code <strong>FOLIO10</strong> for 10% off</span>
+    <span>Free delivery inside Butwal & Kathmandu Valley on orders above <strong>Rs. 2,000</strong> • Code <strong>NEPAL10</strong> for 10% off</span>
     <button type="button" id="closeAnnouncement" aria-label="Dismiss announcement">×</button>
   </div>
 
@@ -1052,22 +1071,22 @@
   <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
       <a href="#top" class="brand">
-        <span class="brand-name">Atelier Folio</span>
-        <span class="brand-tag">Paper & Ink House</span>
+        <span class="brand-name">Himalaya Kagaj</span>
+        <span class="brand-tag">Nepali Paper & Stationery</span>
       </a>
 
       <nav>
         <ul class="nav-links" id="navLinks">
-          <li><a href="#catalog" class="active">Catalog</a></li>
-          <li><a href="#craft">Craft</a></li>
+          <li><a href="#catalog" class="active">Products</a></li>
+          <li><a href="#craft">Lokta Craft</a></li>
           <li><a href="#paper-lab">Paper Lab</a></li>
           <li><a href="#faq">FAQ</a></li>
-          <li><a href="#contact">Inquiries</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <button type="button" class="icon-btn" id="shareUtmBtn" title="Copy UTM Share Link">🔗</button>
+        <button type="button" class="icon-btn" id="shareUtmBtn" title="Copy Share Link (UTM)">🔗</button>
         <button type="button" class="icon-btn" id="openCartBtn" aria-label="Open shopping bag">
           🛍
           <span class="cart-badge" id="cartCount">0</span>
@@ -1082,52 +1101,55 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">✎ Archival Edition 2026</span>
-          <h1>Tactile tools for <em>slow thoughts</em> and lasting ink.</h1>
+          <span class="eyebrow">✦ Made for Nepali Students & Studios</span>
+          <h1>Handmade <em>Lokta paper</em> & everyday school essentials.</h1>
           <p>
-            Discover fountain-pen-friendly cotton notebooks, brass desk accessories,
-            heirloom wax seals, and letterpress correspondence cards crafted for writers,
-            architects, and everyday planners.
+            From authentic Nepali Lokta notebooks and Dhaka-covered diaries to practical
+            registers, gel pens, and geometry sets—priced fairly in Nepali Rupees (Rs.)
+            with fast delivery across Lumbini, Kathmandu, Pokhara, and beyond.
           </p>
           <div class="hero-cta">
-            <a href="#catalog" class="btn btn-primary">Explore Collection</a>
-            <a href="#paper-lab" class="btn btn-outline">Test Paper GSM</a>
+            <a href="#catalog" class="btn btn-primary">Shop Stationery</a>
+            <a href="#paper-lab" class="btn btn-outline">Preview Paper GSM</a>
           </div>
           <div class="hero-stats">
             <div>
-              <strong>120 gsm</strong>
-              <span>Acid-Free Cotton</span>
+              <strong>Rs. 120</strong>
+              <span>Starting Price</span>
             </div>
             <div>
-              <strong>4.9 / 5</strong>
-              <span>Reader Rating</span>
+              <strong>100%</strong>
+              <span>Nepali Lokta Craft</span>
             </div>
             <div>
-              <strong>18</strong>
-              <span>Ink Shades</span>
+              <strong>All 77</strong>
+              <span>Districts Delivery</span>
             </div>
           </div>
         </div>
 
         <div class="hero-card">
-          <div class="desk-preview" id="heroDeskPreview">
-            <div>
-              <small style="text-transform:uppercase;letter-spacing:0.14em;color:var(--ink-muted);font-weight:700;">
-                Desk Study No. 04
-              </small>
+          <div class="hero-img-wrap">
+            <img id="heroPreviewImg" src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=80" alt="Handcrafted notebooks and stationery desk flatlay" />
+            <div class="hero-img-caption" id="heroCaption">
+              Hand-stitched Lokta Diary — Crafted by rural paper artisans
             </div>
-            <p class="desk-quote" id="heroQuote">
-              “A good sheet of paper invites honesty before the nib even touches down.”
-            </p>
-            <div class="wax-seal" id="heroSeal">AF</div>
           </div>
           <div class="swatch-row">
-            <span style="font-size:0.86rem;color:var(--ink-muted);font-weight:600;">Switch Ink Mood:</span>
+            <span style="font-size:0.86rem;color:var(--ink-muted);font-weight:600;">Preview Cover Theme:</span>
             <div class="swatches" id="heroSwatches">
-              <button type="button" class="swatch active" data-color="#9e3b2b" data-quote="“A good sheet of paper invites honesty before the nib even touches down.”" style="background:#9e3b2b;" aria-label="Terracotta Ink"></button>
-              <button type="button" class="swatch" data-color="#2f4f46" data-quote="“Quiet mornings, warm brass, and pages left intentionally blank.”" style="background:#2f4f46;" aria-label="Pine Ink"></button>
-              <button type="button" class="swatch" data-color="#1f2933" data-quote="“Structure is freedom when every margin has a purpose.”" style="background:#1f2933;" aria-label="Iron Gall Ink"></button>
-              <button type="button" class="swatch" data-color="#b08d57" data-quote="“Save the envelopes worth keeping; seal the rest in gold.”" style="background:#b08d57;" aria-label="Brass Ink"></button>
+              <button type="button" class="swatch active"
+                data-img="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=80"
+                data-caption="Hand-stitched Lokta Diary — Crafted by rural paper artisans"
+                style="background:#9e2a2b;" aria-label="Dhaka Crimson"></button>
+              <button type="button" class="swatch"
+                data-img="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=900&q=80"
+                data-caption="Smooth Gel & Fountain Pens — Perfect for TU & +2 exams"
+                style="background:#1d3557;" aria-label="Himalayan Blue"></button>
+              <button type="button" class="swatch"
+                data-img="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=900&q=80"
+                data-caption="Art Pencils & Pastel Sets — Ready for engineering & fine arts"
+                style="background:#b08d57;" aria-label="Brass Gold"></button>
             </div>
           </div>
         </div>
@@ -1139,22 +1161,22 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Stationery Catalog</h2>
-            <p>Filter by category, search by material, or sort by price to curate your desk.</p>
+            <h2>Stationery Collection</h2>
+            <p>Browse notebooks, exam pens, Lokta gift sets, and office supplies priced in Rs.</p>
           </div>
         </div>
 
         <div class="filter-bar">
           <div class="filter-tabs" id="categoryTabs">
-            <button type="button" class="filter-btn active" data-cat="all">All Goods</button>
-            <button type="button" class="filter-btn" data-cat="notebooks">Notebooks</button>
-            <button type="button" class="filter-btn" data-cat="pens">Pens & Ink</button>
-            <button type="button" class="filter-btn" data-cat="seals">Wax & Seals</button>
-            <button type="button" class="filter-btn" data-cat="desk">Desk Objects</button>
+            <button type="button" class="filter-btn active" data-cat="all">All Items</button>
+            <button type="button" class="filter-btn" data-cat="lokta">Lokta & Diaries</button>
+            <button type="button" class="filter-btn" data-cat="school">School & College</button>
+            <button type="button" class="filter-btn" data-cat="pens">Pens & Markers</button>
+            <button type="button" class="filter-btn" data-cat="art">Art & Craft</button>
           </div>
 
           <div class="catalog-controls">
-            <input type="search" id="searchInput" placeholder="Search items (e.g., brass, grid)..." />
+            <input type="search" id="searchInput" placeholder="Search (e.g., Lokta, pen, copy)..." />
             <select id="sortSelect" aria-label="Sort products">
               <option value="featured">Sort: Featured</option>
               <option value="price-asc">Price: Low to High</option>
@@ -1168,21 +1190,21 @@
       </div>
     </section>
 
-    <!-- Craft Banner -->
+    <!-- Lokta Craft Banner -->
     <section id="craft">
       <div class="container">
         <div class="craft-banner">
           <div class="craft-item">
-            <h3>Lay-Flat Smyth Binding</h3>
-            <p>Thread-sewn signatures open completely flat at 180 degrees so left- and right-handed writers never fight the spine.</p>
+            <h3>Authentic Nepali Lokta</h3>
+            <p>Made from the renewable bark of the high-altitude Daphne bush—naturally acid-free, durable, and insect-resistant.</p>
           </div>
           <div class="craft-item">
-            <h3>Zero Feathering Coatings</h3>
-            <p>Calendered cotton and Japanese blend sheets resist bleed-through from broad nibs, rollerballs, and archival fineliners.</p>
+            <h3>Student & Office Ready</h3>
+            <p>Affordable A4 registers, exam writing boards, and quick-dry gel pens stocked for schools, colleges, and banks across Nepal.</p>
           </div>
           <div class="craft-item">
-            <h3>Plastic-Free Packaging</h3>
-            <p>Every parcel is wrapped in recycled kraft tissue, sealed with botanical twine, and stamped with batch provenance.</p>
+            <h3>Local Payment Support</h3>
+            <p>Pay conveniently with eSewa, Khalti, Fonepay QR, or Cash on Delivery right at your doorstep.</p>
           </div>
         </div>
       </div>
@@ -1193,8 +1215,8 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Interactive Paper & Ruling Lab</h2>
-            <p>Adjust paper weight (GSM), line spacing, and ink tint to preview how your notes behave.</p>
+            <h2>Interactive Paper & Copy Preview</h2>
+            <p>Slide to test paper thickness (GSM) and line spacing before ordering your notebooks.</p>
           </div>
         </div>
 
@@ -1203,9 +1225,9 @@
             <div class="range-group">
               <label for="gsmSlider">
                 <span>Paper Weight</span>
-                <span id="gsmValue">120 GSM</span>
+                <span id="gsmValue">100 GSM</span>
               </label>
-              <input type="range" id="gsmSlider" min="80" max="220" step="10" value="120" />
+              <input type="range" id="gsmSlider" min="60" max="200" step="10" value="100" />
             </div>
 
             <div class="range-group">
@@ -1217,20 +1239,20 @@
             </div>
 
             <div class="field">
-              <label for="rulingSelect">Page Ruling</label>
+              <label for="rulingSelect">Page Pattern</label>
               <select id="rulingSelect">
-                <option value="dots">5mm Dot Grid</option>
-                <option value="ruled">College Ruled</option>
-                <option value="blank">Blank Archival</option>
+                <option value="ruled">Single Ruled (College Copy)</option>
+                <option value="dots">Dot Grid (Bullet Journal)</option>
+                <option value="blank">Plain Unruled (Lokta Sketch)</option>
               </select>
             </div>
           </div>
 
           <div class="paper-sample" id="paperSample">
-            <h4>Weekly Ledger & Drafts</h4>
+            <h4>Lecture Notes • Digital Marketing</h4>
             <p id="sampleText">
-              Tuesday evening: finalize campaign UTM links, test fountain pen shading on cotton rag,
-              and archive three rough sketches for the spring correspondence suite.
+              Task for today: share the tracked WhatsApp and Facebook UTM links with classmates,
+              verify Realtime active users in Google Analytics 4, and prepare practical screenshots.
             </p>
           </div>
         </div>
@@ -1243,89 +1265,95 @@
         <div class="section-head">
           <div>
             <h2>Frequently Asked Questions</h2>
-            <p>Quick answers about refills, international dispatch, and custom monogramming.</p>
+            <p>Delivery, payment, and bulk college order details for Nepal.</p>
           </div>
         </div>
 
         <div class="faq-list" id="faqList">
           <div class="faq-item">
             <button type="button" class="faq-question">
-              Are your fountain pens compatible with standard international converters?
+              How do you deliver outside Butwal and Kathmandu?
               <span>+</span>
             </button>
             <div class="faq-answer">
-              Yes. Every Atelier Folio fountain pen ships with a threaded converter and accepts standard short or long cartridges.
+              We dispatch nationwide via Nepal Post and local courier partners to Pokhara, Chitwan, Biratnagar, Itahari, Nepalgunj, and all 77 districts within 2–4 working days.
             </div>
           </div>
           <div class="faq-item">
             <button type="button" class="faq-question">
-              Can I order custom brass wax seal dies for studios or weddings?
+              Which payment methods are accepted?
               <span>+</span>
             </button>
             <div class="faq-answer">
-              Yes, vector crests and monograms are CNC-engraved on 25mm or 30mm solid brass heads with a 10-day turnaround.
+              You can pay via eSewa, Khalti, Fonepay QR, bank transfer, or Cash on Delivery (COD) for local orders.
             </div>
           </div>
           <div class="faq-item">
             <button type="button" class="faq-question">
-              Do you offer wholesale or classroom stationery packs?
+              Do you give discounts for bulk school or office orders?
               <span>+</span>
             </button>
             <div class="faq-answer">
-              We provide tiered studio packs starting at 15 units. Use the inquiry form below with your estimated quantity.
+              Yes! Orders of 20+ copies or gift diaries receive wholesale pricing. Send us a message in the Contact section below.
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact / Inquiries -->
+    <!-- Contact -->
     <section id="contact">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Studio Inquiries & Dispatch</h2>
-            <p>Request a paper swatch book, ask about custom embossing, or join our seasonal release list.</p>
+            <h2>Contact & Bulk Orders</h2>
+            <p>Reach out for wholesale pricing, custom Dhaka-cover diaries, or store pickup.</p>
           </div>
         </div>
 
         <div class="contact-grid">
           <div class="contact-card">
-            <h3 style="font-family:var(--font-serif);font-size:1.7rem;margin-bottom:10px;">Visit the Bindery</h3>
+            <h3 style="font-family:var(--font-serif);font-size:1.7rem;margin-bottom:10px;">Our Nepal Outlets</h3>
             <p style="color:var(--ink-muted);margin-bottom:16px;">
-              Open Tuesday through Saturday, 10:00 AM – 6:00 PM for nib testing and custom embossing.
+              Open Sunday through Friday, 9:30 AM – 7:00 PM (Saturday closed).
             </p>
             <ul style="list-style:none;display:grid;gap:10px;font-size:0.92rem;">
-              <li><strong>Address:</strong> 48 Chancery Lane, Paper Quarter</li>
-              <li><strong>Email:</strong> hello@atelierfolio.example</li>
-              <li><strong>Promo Code:</strong> <code>FOLIO10</code> (10% off)</li>
+              <li><strong>Butwal Branch:</strong> Traffic Chowk, Lumbini Province</li>
+              <li><strong>Kathmandu Branch:</strong> New Road (Bishal Bazar area)</li>
+              <li><strong>Phone / WhatsApp:</strong> +977-9800000000 (Demo)</li>
+              <li><strong>Promo Code:</strong> <code>NEPAL10</code> (10% off)</li>
             </ul>
+            <div class="payment-strip">
+              <span class="pay-pill pay-esewa">eSewa</span>
+              <span class="pay-pill pay-khalti">Khalti</span>
+              <span class="pay-pill pay-cod">Cash on Delivery</span>
+            </div>
           </div>
 
           <form class="contact-form" id="inquiryForm" novalidate>
             <div class="form-row">
               <div class="field">
-                <label for="senderName">Your Name</label>
-                <input type="text" id="senderName" placeholder="Clara Lindqvist" required />
+                <label for="senderName">Full Name</label>
+                <input type="text" id="senderName" placeholder="Sita Sharma" required />
               </div>
               <div class="field">
-                <label for="senderEmail">Email Address</label>
-                <input type="email" id="senderEmail" placeholder="clara@example.com" required />
+                <label for="senderPhone">Phone / Email</label>
+                <input type="text" id="senderPhone" placeholder="98XXXXXXXX or email" required />
               </div>
             </div>
             <div class="field">
-              <label for="topicSelect">Topic</label>
+              <label for="topicSelect">Order Type</label>
               <select id="topicSelect">
-                <option value="swatch">Swatch Book Request</option>
-                <option value="custom">Custom Wax Seal / Embossing</option>
-                <option value="wholesale">Wholesale / Studio Order</option>
+                <option value="retail">Single / Student Order</option>
+                <option value="dhaka">Custom Dhaka / Lokta Gift Set</option>
+                <option value="bulk">School / Office Bulk Order</option>
               </select>
             </div>
             <div class="field">
               <label for="messageBox">Message</label>
-              <textarea id="messageBox" rows="4" placeholder="Tell us about your project or preferred paper weight..." required></textarea>
+              <textarea id="messageBox" rows="4" placeholder="Write the items and city (e.g., Butwal, Pokhara, Kathmandu)..." required></textarea>
             </div>
-            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+            <button type="submit" class="btn btn-primary">Send Message</button>
             <div class="form-status" id="formStatus" role="status"></div>
           </form>
         </div>
@@ -1338,38 +1366,38 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Atelier Folio</h4>
-          <p style="font-size:0.9rem;color:rgba(223,213,197,0.8);">
-            Independent stationery house dedicated to archival paper, balanced instruments, and unhurried craft.
+          <h4>Himalaya Kagaj</h4>
+          <p style="font-size:0.9rem;color:rgba(228,221,208,0.82);">
+            Celebrating Nepali Lokta papermaking and reliable stationery for students, artists, and offices across Nepal.
           </p>
         </div>
         <div>
-          <h4>Collections</h4>
+          <h4>Shop</h4>
           <ul>
-            <li><a href="#catalog">Cotton Notebooks</a></li>
-            <li><a href="#catalog">Fountain Pens</a></li>
-            <li><a href="#catalog">Wax Seal Kits</a></li>
+            <li><a href="#catalog">Lokta Diaries</a></li>
+            <li><a href="#catalog">School Registers</a></li>
+            <li><a href="#catalog">Pens & Art Sets</a></li>
           </ul>
         </div>
         <div>
-          <h4>Studio</h4>
+          <h4>Information</h4>
           <ul>
-            <li><a href="#craft">Bookbinding</a></li>
+            <li><a href="#craft">Lokta Craft</a></li>
             <li><a href="#paper-lab">Paper Lab</a></li>
             <li><a href="#faq">FAQ</a></li>
           </ul>
         </div>
         <div>
-          <h4>Connect</h4>
+          <h4>Share</h4>
           <ul>
-            <li><a href="#contact">Custom Orders</a></li>
-            <li><a href="#" id="footerShareLink">Copy Tracked Link</a></li>
+            <li><a href="#contact">Bulk Inquiries</a></li>
+            <li><a href="#" id="footerShareLink">Copy UTM Share Link</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="yearSpan"></span> Atelier Folio. All rights reserved.</span>
-        <span>Built with HTML5, CSS3 & jQuery</span>
+        <span>© <span id="yearSpan"></span> Himalaya Kagaj & Stationery, Nepal.</span>
+        <span>Digital Marketing Practical Demo • Prices in NPR (Rs.)</span>
       </div>
     </div>
   </footer>
@@ -1384,18 +1412,26 @@
     <div class="drawer-items" id="cartItems"></div>
     <div class="drawer-foot">
       <div class="promo-row">
-        <input type="text" id="promoInput" placeholder="Promo code (try FOLIO10)" />
+        <input type="text" id="promoInput" placeholder="Promo code (try NEPAL10)" />
         <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Apply</button>
+      </div>
+      <div class="field" style="margin-bottom:10px;">
+        <label for="paymentMethod" style="font-size:0.8rem;">Payment Method</label>
+        <select id="paymentMethod" style="padding:8px 10px;">
+          <option value="eSewa">eSewa Digital Wallet</option>
+          <option value="Khalti">Khalti Wallet</option>
+          <option value="COD">Cash on Delivery (COD)</option>
+        </select>
       </div>
       <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.92rem;">
         <span>Discount</span>
-        <span id="discountAmount">$0.00</span>
+        <span id="discountAmount">Rs. 0</span>
       </div>
       <div style="display:flex;justify-content:space-between;margin-bottom:14px;font-weight:700;font-size:1.08rem;">
-        <span>Subtotal</span>
-        <span id="subtotalAmount">$0.00</span>
+        <span>Total</span>
+        <span id="subtotalAmount">Rs. 0</span>
       </div>
-      <button type="button" class="btn btn-primary" id="checkoutBtn" style="width:100%;">Proceed to Checkout</button>
+      <button type="button" class="btn btn-primary" id="checkoutBtn" style="width:100%;">Confirm Demo Order</button>
     </div>
   </aside>
 
@@ -1403,11 +1439,12 @@
   <div class="modal-backdrop" id="quickViewModal" role="dialog" aria-modal="true">
     <div class="modal-box">
       <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">×</button>
+      <img src="" alt="" class="modal-img" id="modalImg" />
       <div class="product-meta" id="modalCategory"></div>
-      <h3 class="product-title" id="modalTitle" style="font-size:2rem;margin:6px 0 10px;"></h3>
+      <h3 class="product-title" id="modalTitle" style="font-size:1.85rem;margin:6px 0 8px;"></h3>
       <p class="product-desc" id="modalDesc" style="margin-bottom:16px;"></p>
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
-        <strong class="price" id="modalPrice" style="font-size:1.35rem;"></strong>
+        <strong class="price" id="modalPrice" style="font-size:1.3rem;"></strong>
         <button type="button" class="btn btn-primary" id="modalAddBtn">Add to Bag</button>
       </div>
     </div>
@@ -1420,64 +1457,58 @@
     (function () {
       const PRODUCTS = [
         {
-          id: "nb-01",
-          title: "Kyoto Dot Folio A5",
-          category: "notebooks",
-          badge: "Bestseller",
-          glyph: "A5",
-          tint: "#efe6d5",
-          price: 28,
-          desc: "192 numbered pages of 120gsm archival cream paper with ribbon marker and lay-flat spine."
+          id: "lk-01",
+          title: "Handmade Lokta & Dhaka Diary (A5)",
+          category: "lokta",
+          badge: "Nepali Craft",
+          price: 850,
+          img: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=80",
+          desc: "Traditional Nepali Lokta sheets wrapped in authentic Palpali Dhaka fabric border with wooden button clasp."
         },
         {
-          id: "pen-01",
-          title: "Brass Architect Fountain Pen",
+          id: "sc-01",
+          title: "A4 Spiral College Register (300 Pages)",
+          category: "school",
+          badge: "Student Pick",
+          price: 320,
+          img: "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=700&q=80",
+          desc: "Smooth 70gsm single-ruled pages with sturdy waterproof cover designed for +2, BBS, and engineering notes."
+        },
+        {
+          id: "pn-01",
+          title: "Smooth Blue & Black Gel Pen Pack (10 pcs)",
           category: "pens",
-          badge: "Limited",
-          glyph: "EF",
-          tint: "#e6ebe8",
-          price: 64,
-          desc: "Balanced solid-brass barrel paired with a German steel extra-fine nib for crisp technical notes."
+          badge: "Exam Ready",
+          price: 250,
+          img: "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=700&q=80",
+          desc: "Quick-drying 0.5mm gel ink pens that glide cleanly without smudging during long board exams."
         },
         {
-          id: "seal-01",
-          title: "Botanical Wax Seal Kit",
-          category: "seals",
-          badge: "Gift Pick",
-          glyph: "W",
-          tint: "#f3e3df",
-          price: 36,
-          desc: "Includes a removable brass stamp head, melting spoon, wickless tealight, and 60 sealing beads."
+          id: "ar-01",
+          title: "Watercolor & Sketch Pencil Kit",
+          category: "art",
+          badge: "Creative",
+          price: 690,
+          img: "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=700&q=80",
+          desc: "Complete drawing set with graphite shading pencils, sharpener, kneaded eraser, and bright color sticks."
         },
         {
-          id: "desk-01",
-          title: "Weighted Brass Ruler 15cm",
-          category: "desk",
-          badge: "Studio",
-          glyph: "15",
-          tint: "#ece6da",
-          price: 22,
-          desc: "Etched millimeter and inch graduations with a cork backing that grips drafting sheets cleanly."
+          id: "lk-02",
+          title: "Lokta Greeting Cards & Envelopes (Set of 6)",
+          category: "lokta",
+          badge: "Gift Set",
+          price: 450,
+          img: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=700&q=80",
+          desc: "Eco-friendly deckle-edge Nepali paper cards ideal for Dashain, Tihar, weddings, and thank-you notes."
         },
         {
-          id: "nb-02",
-          title: "Cotton Correspondence Deck",
-          category: "notebooks",
-          badge: "New",
-          glyph: "24",
-          tint: "#f4efe6",
-          price: 32,
-          desc: "24 flat note cards and matching deckle-edge envelopes pressed on 300gsm cotton rag."
-        },
-        {
-          id: "pen-02",
-          title: "Iron Gall Ink Bottle 50ml",
-          category: "pens",
-          badge: "Archival",
-          glyph: "50",
-          tint: "#e3e8ec",
-          price: 24,
-          desc: "Water-resistant slate-black ink formulated with subtle shading for journals and signatures."
+          id: "sc-02",
+          title: "Desk Organizer & Highlighters Combo",
+          category: "school",
+          badge: "Office",
+          price: 540,
+          img: "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?auto=format&fit=crop&w=700&q=80",
+          desc: "Pastel chisel-tip highlighters, sticky index tabs, metal clips, and mini stapler for tidy study desks."
         }
       ];
 
@@ -1498,8 +1529,8 @@
         window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
       }
 
-      function formatMoney(num) {
-        return "$" + Number(num).toFixed(2);
+      function formatRs(num) {
+        return "Rs. " + Math.round(Number(num)).toLocaleString("en-IN");
       }
 
       function getFilteredProducts() {
@@ -1527,7 +1558,7 @@
         const items = getFilteredProducts();
 
         if (!items.length) {
-          grid.innerHTML = `<p style="grid-column:1/-1;color:var(--ink-muted);padding:20px 0;">No stationery pieces match your filter.</p>`;
+          grid.innerHTML = `<p style="grid-column:1/-1;color:var(--ink-muted);padding:20px 0;">No stationery items match your search.</p>`;
           return;
         }
 
@@ -1535,16 +1566,16 @@
           .map(
             (p) => `
           <article class="product-card" data-id="${p.id}">
-            <div class="product-thumb" style="background:${p.tint};">
+            <div class="product-thumb">
+              <img src="${p.img}" alt="${p.title}" loading="lazy" />
               <span class="product-badge">${p.badge}</span>
-              <span class="product-glyph">${p.glyph}</span>
             </div>
             <div class="product-body">
               <span class="product-meta">${p.category}</span>
               <h3 class="product-title">${p.title}</h3>
               <p class="product-desc">${p.desc}</p>
               <div class="product-footer">
-                <span class="price">${formatMoney(p.price)}</span>
+                <span class="price">${formatRs(p.price)}</span>
                 <div class="card-actions">
                   <button type="button" class="btn btn-outline btn-sm quick-view-btn" data-id="${p.id}">View</button>
                   <button type="button" class="btn btn-primary btn-sm add-cart-btn" data-id="${p.id}">Add</button>
@@ -1593,8 +1624,8 @@
         const subtotal = Math.max(0, rawTotal - discount);
 
         countEl.textContent = String(totalQty);
-        discountEl.textContent = "-" + formatMoney(discount);
-        subtotalEl.textContent = formatMoney(subtotal);
+        discountEl.textContent = "-" + formatRs(discount);
+        subtotalEl.textContent = formatRs(subtotal);
 
         if (!state.cart.length) {
           container.innerHTML = `<p style="color:var(--ink-muted);font-size:0.92rem;">Your bag is currently empty.</p>`;
@@ -1607,10 +1638,10 @@
           <div class="cart-item">
             <div class="cart-item-top">
               <span>${item.title}</span>
-              <span>${formatMoney(item.price * item.qty)}</span>
+              <span>${formatRs(item.price * item.qty)}</span>
             </div>
             <div style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:0.82rem;color:var(--ink-muted);">${formatMoney(item.price)} each</span>
+              <span style="font-size:0.82rem;color:var(--ink-muted);">${formatRs(item.price)} each</span>
               <div class="qty-controls">
                 <button type="button" class="qty-btn dec-btn" data-id="${item.id}">−</button>
                 <span style="font-size:0.9rem;min-width:18px;text-align:center;">${item.qty}</span>
@@ -1637,10 +1668,12 @@
         const product = PRODUCTS.find((p) => p.id === id);
         if (!product) return;
         state.activeModalId = id;
+        document.getElementById("modalImg").src = product.img;
+        document.getElementById("modalImg").alt = product.title;
         document.getElementById("modalCategory").textContent = product.category;
         document.getElementById("modalTitle").textContent = product.title;
         document.getElementById("modalDesc").textContent = product.desc;
-        document.getElementById("modalPrice").textContent = formatMoney(product.price);
+        document.getElementById("modalPrice").textContent = formatRs(product.price);
         document.getElementById("quickViewModal").classList.add("open");
       }
 
@@ -1660,7 +1693,7 @@
         document.getElementById("spacingValue").textContent = `${spacing.toFixed(1)}x`;
 
         text.style.lineHeight = String(spacing);
-        sample.style.borderWidth = gsm >= 180 ? "2px" : "1px";
+        sample.style.borderWidth = gsm >= 150 ? "2px" : "1px";
 
         if (ruling === "dots") {
           sample.style.backgroundImage = "radial-gradient(rgba(31,41,51,0.22) 1px, transparent 0)";
@@ -1676,20 +1709,19 @@
 
       function copyUtmLink() {
         const base = window.location.href.split("?")[0];
-        const tracked = `${base}?utm_source=share&utm_medium=social&utm_campaign=atelier_folio`;
+        const tracked = `${base}?utm_source=whatsapp&utm_medium=social&utm_campaign=nepal_stationery`;
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(tracked).catch(() => {});
         }
-        showToast("Copied UTM share link to clipboard.");
+        showToast("Copied UTM share link for WhatsApp / Messenger!");
       }
 
-      // Initialize UI
+      // Init
       document.getElementById("yearSpan").textContent = String(new Date().getFullYear());
       renderProducts();
       renderCart();
       updatePaperSample();
 
-      // Event Delegation (Vanilla + jQuery enhancements)
       document.addEventListener("click", (e) => {
         if (e.target.matches(".add-cart-btn")) {
           addToCart(e.target.dataset.id);
@@ -1715,27 +1747,28 @@
 
       document.getElementById("applyPromoBtn").addEventListener("click", () => {
         const code = document.getElementById("promoInput").value.trim().toUpperCase();
-        if (code === "FOLIO10") {
+        if (code === "NEPAL10") {
           state.discountRate = 0.1;
           renderCart();
-          showToast("Promo FOLIO10 applied (10% off).");
+          showToast("Promo NEPAL10 applied (10% off)!");
         } else {
           state.discountRate = 0;
           renderCart();
-          showToast("Unknown code. Try FOLIO10.");
+          showToast("Invalid code. Try NEPAL10.");
         }
       });
 
       document.getElementById("checkoutBtn").addEventListener("click", () => {
         if (!state.cart.length) {
-          showToast("Add an item before checking out.");
+          showToast("Please add an item first.");
           return;
         }
+        const pay = document.getElementById("paymentMethod").value;
         state.cart = [];
         state.discountRate = 0;
         renderCart();
         closeCart();
-        showToast("Demo order placed. Thank you for visiting Atelier Folio!");
+        showToast(`Demo order confirmed via ${pay}. Dhanyabad!`);
       });
 
       document.getElementById("shareUtmBtn").addEventListener("click", copyUtmLink);
@@ -1761,18 +1794,18 @@
       document.getElementById("inquiryForm").addEventListener("submit", (e) => {
         e.preventDefault();
         const name = document.getElementById("senderName").value.trim();
-        const email = document.getElementById("senderEmail").value.trim();
+        const phone = document.getElementById("senderPhone").value.trim();
         const msg = document.getElementById("messageBox").value.trim();
         const status = document.getElementById("formStatus");
 
-        if (!name || !email || !msg) {
-          status.style.color = "#9e3b2b";
-          status.textContent = "Please complete all required fields.";
+        if (!name || !phone || !msg) {
+          status.style.color = "#9e2a2b";
+          status.textContent = "Please fill in all required fields.";
           return;
         }
 
-        status.style.color = "#2f4f46";
-        status.textContent = `Thanks, ${name} — your studio inquiry has been recorded locally.`;
+        status.style.color = "#2b8a3e";
+        status.textContent = `Dhanyabad ${name}! Your message has been recorded for our demo.`;
         e.target.reset();
       });
 
@@ -1797,12 +1830,12 @@
           $("#heroSwatches").on("click", ".swatch", function () {
             $("#heroSwatches .swatch").removeClass("active");
             $(this).addClass("active");
-            const color = $(this).data("color");
-            const quote = $(this).data("quote");
-            $("#heroSeal").css("background", color);
-            $("#heroQuote").fadeOut(140, function () {
-              $(this).html(quote).fadeIn(180);
+            const img = $(this).data("img");
+            const caption = $(this).data("caption");
+            $("#heroPreviewImg").fadeOut(140, function () {
+              $(this).attr("src", img).fadeIn(200);
             });
+            $("#heroCaption").html(caption);
           });
 
           $(".faq-question").on("click", function () {
@@ -1825,4 +1858,4 @@
   </script>
 </body>
 </html>
-
+ 
