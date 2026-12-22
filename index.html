@@ -1,11 +1,11 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html>
   <head>
     <title> Goldstar Shoes - Analytics Lab</title>
 
     
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RVPJRBSM35"></script>
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVPJRBSM35"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -19,4 +19,1811 @@
     <h1>Welcome to Goldstar Shoes</h1>
     <p>This sites is created for Google Analytics practice.</p>
   </body>
+</html> --> 
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Atelier Folio — Archival notebooks, fountain pens, wax seals, and cotton paper goods." />
+  <title>Atelier Folio — Fine Stationery & Paper Goods</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <!-- Optional GA4 Placeholder (replace G-XXXXXXXXXX with your property Measurement ID) -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <style>
+    :root {
+      --bg-paper: #f7f3eb;
+      --bg-surface: #fffdf9;
+      --bg-kraft: #e9dfd0;
+      --ink-primary: #1f2933;
+      --ink-muted: #5c6670;
+      --accent-seal: #9e3b2b;
+      --accent-seal-hover: #7d2c1f;
+      --accent-forest: #2f4f46;
+      --accent-brass: #b08d57;
+      --border-rule: #dfd5c5;
+      --shadow-soft: 0 10px 30px rgba(31, 41, 51, 0.07);
+      --shadow-lift: 0 18px 40px rgba(31, 41, 51, 0.13);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-paper);
+      background-image: radial-gradient(rgba(31, 41, 51, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: transparent;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1180px, 92vw);
+      margin: 0 auto;
+    }
+
+    /* Announcement Strip */
+    .announcement-bar {
+      background: var(--accent-forest);
+      color: #f7f3eb;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      padding: 9px 16px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .announcement-bar button {
+      color: #e5cfa8;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0 6px;
+    }
+
+    /* Header & Nav */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(247, 243, 235, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-rule);
+      transition: box-shadow var(--transition);
+    }
+
+    .site-header.scrolled {
+      box-shadow: var(--shadow-soft);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink-primary);
+    }
+
+    .brand-tag {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent-brass);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      position: relative;
+      padding: 4px 0;
+      transition: color var(--transition);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 1.5px;
+      background: var(--accent-seal);
+      transition: width var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--ink-primary);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-btn {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border-rule);
+      background: var(--bg-surface);
+      display: grid;
+      place-items: center;
+      font-size: 1.05rem;
+      transition: transform var(--transition), border-color var(--transition);
+    }
+
+    .icon-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent-brass);
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      min-width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      background: var(--accent-seal);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      padding: 0 5px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      font-size: 1.4rem;
+      padding: 6px;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 64px 0 54px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-seal);
+      background: rgba(158, 59, 43, 0.09);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.6rem, 5vw, 4.1rem);
+      font-weight: 600;
+      line-height: 1.06;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent-forest);
+    }
+
+    .hero p {
+      color: var(--ink-muted);
+      font-size: 1.04rem;
+      max-width: 54ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: all var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--accent-seal);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-seal-hover);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-rule);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink-primary);
+      transform: translateY(-2px);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-rule);
+    }
+
+    .hero-stats strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      color: var(--ink-primary);
+    }
+
+    .hero-stats span {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .hero-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-lift);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent-seal), var(--accent-brass), var(--accent-forest));
+    }
+
+    .desk-preview {
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-md);
+      background:
+        linear-gradient(135deg, rgba(47, 79, 70, 0.14), rgba(176, 141, 87, 0.22)),
+        repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 27px,
+          rgba(31, 41, 51, 0.07) 28px
+        );
+      background-color: #f2eadc;
+      border: 1px solid var(--border-rule);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .wax-seal {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #be4d3a, #7b281b);
+      color: #f7ead7;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(123, 40, 27, 0.35);
+      align-self: flex-end;
+    }
+
+    .desk-quote {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-style: italic;
+      color: var(--ink-primary);
+      line-height: 1.25;
+    }
+
+    .swatch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .swatches {
+      display: flex;
+      gap: 8px;
+    }
+
+    .swatch {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1px var(--border-rule);
+      transition: transform var(--transition);
+    }
+
+    .swatch.active {
+      transform: scale(1.18);
+      box-shadow: 0 0 0 2px var(--ink-primary);
+    }
+
+    /* Sections */
+    section {
+      padding: 68px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      font-weight: 600;
+      line-height: 1.1;
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+      max-width: 48ch;
+      font-size: 0.96rem;
+    }
+
+    /* Filter Toolbar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 28px;
+      padding: 14px 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-md);
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--bg-paper);
+      border: 1px solid transparent;
+      transition: all var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--ink-primary);
+      color: #fff;
+    }
+
+    .catalog-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .catalog-controls input,
+    .catalog-controls select {
+      padding: 9px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-rule);
+      background: var(--bg-paper);
+      font-size: 0.88rem;
+      color: var(--ink-primary);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .product-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lift);
+    }
+
+    .product-thumb {
+      height: 210px;
+      display: grid;
+      place-items: center;
+      position: relative;
+      padding: 20px;
+      border-bottom: 1px solid var(--border-rule);
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-rule);
+    }
+
+    .product-glyph {
+      font-family: var(--font-serif);
+      font-size: 3.5rem;
+      color: var(--ink-primary);
+      opacity: 0.85;
+    }
+
+    .product-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .product-meta {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-brass);
+      font-weight: 700;
+    }
+
+    .product-title {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    .product-desc {
+      font-size: 0.89rem;
+      color: var(--ink-muted);
+      flex: 1;
+    }
+
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-rule);
+      gap: 10px;
+    }
+
+    .price {
+      font-weight: 700;
+      font-size: 1.08rem;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-sm {
+      padding: 8px 13px;
+      font-size: 0.82rem;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Craft & Paper Guide */
+    .craft-banner {
+      background: var(--bg-kraft);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .craft-item h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .craft-item p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* Paper Weight Interactive Lab */
+    .paper-lab {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .paper-sample {
+      border-radius: var(--radius-md);
+      padding: 28px;
+      border: 1px solid var(--border-rule);
+      background: #fffefa;
+      box-shadow: var(--shadow-soft);
+      transition: all var(--transition);
+    }
+
+    .paper-sample h4 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+    }
+
+    .range-group {
+      margin-bottom: 18px;
+    }
+
+    .range-group label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent-seal);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      padding: 18px 22px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 22px 18px;
+      color: var(--ink-muted);
+      font-size: 0.93rem;
+    }
+
+    /* Contact / Newsletter */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 32px;
+    }
+
+    .contact-card,
+    .contact-form {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field textarea,
+    .field select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-rule);
+      background: var(--bg-paper);
+      font-size: 0.92rem;
+    }
+
+    .form-status {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent-forest);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink-primary);
+      color: #dfd5c5;
+      padding: 52px 0 28px;
+      margin-top: 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(223, 213, 197, 0.18);
+    }
+
+    .footer-grid h4 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .footer-grid ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.89rem;
+    }
+
+    .footer-grid a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.83rem;
+      color: rgba(223, 213, 197, 0.72);
+    }
+
+    /* Cart Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 26, 32, 0.5);
+      z-index: 1200;
+      display: none;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: -440px;
+      width: min(420px, 100vw);
+      height: 100vh;
+      background: var(--bg-surface);
+      z-index: 1300;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -12px 0 36px rgba(0, 0, 0, 0.18);
+      transition: right var(--transition);
+    }
+
+    .cart-drawer.open {
+      right: 0;
+    }
+
+    .drawer-head {
+      padding: 20px 22px;
+      border-bottom: 1px solid var(--border-rule);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .drawer-head h3 {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+    }
+
+    .drawer-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 22px;
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+
+    .cart-item {
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      background: var(--bg-paper);
+      display: grid;
+      gap: 6px;
+    }
+
+    .cart-item-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      font-weight: 600;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 4px;
+      border: 1px solid var(--border-rule);
+      background: #fff;
+      font-weight: 700;
+    }
+
+    .drawer-foot {
+      padding: 18px 22px;
+      border-top: 1px solid var(--border-rule);
+      background: var(--bg-paper);
+    }
+
+    .promo-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .promo-row input {
+      flex: 1;
+      padding: 9px 12px;
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-sm);
+      background: #fff;
+    }
+
+    /* Quick View Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 26, 32, 0.55);
+      z-index: 1400;
+      display: none;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: grid;
+    }
+
+    .modal-box {
+      background: var(--bg-surface);
+      border-radius: var(--radius-lg);
+      width: min(560px, 100%);
+      padding: 28px;
+      border: 1px solid var(--border-rule);
+      box-shadow: var(--shadow-lift);
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      font-size: 1.4rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink-primary);
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1500;
+      transition: all var(--transition);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .product-grid,
+      .craft-banner,
+      .paper-lab,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .mobile-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-rule);
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement -->
+  <div class="announcement-bar" id="announcementBar">
+    <span>Complimentary shipping on stationery orders over $65 • Use code <strong>FOLIO10</strong> for 10% off</span>
+    <button type="button" id="closeAnnouncement" aria-label="Dismiss announcement">×</button>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-name">Atelier Folio</span>
+        <span class="brand-tag">Paper & Ink House</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#catalog" class="active">Catalog</a></li>
+          <li><a href="#craft">Craft</a></li>
+          <li><a href="#paper-lab">Paper Lab</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Inquiries</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="shareUtmBtn" title="Copy UTM Share Link">🔗</button>
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="Open shopping bag">
+          🛍
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">✎ Archival Edition 2026</span>
+          <h1>Tactile tools for <em>slow thoughts</em> and lasting ink.</h1>
+          <p>
+            Discover fountain-pen-friendly cotton notebooks, brass desk accessories,
+            heirloom wax seals, and letterpress correspondence cards crafted for writers,
+            architects, and everyday planners.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary">Explore Collection</a>
+            <a href="#paper-lab" class="btn btn-outline">Test Paper GSM</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>120 gsm</strong>
+              <span>Acid-Free Cotton</span>
+            </div>
+            <div>
+              <strong>4.9 / 5</strong>
+              <span>Reader Rating</span>
+            </div>
+            <div>
+              <strong>18</strong>
+              <span>Ink Shades</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="desk-preview" id="heroDeskPreview">
+            <div>
+              <small style="text-transform:uppercase;letter-spacing:0.14em;color:var(--ink-muted);font-weight:700;">
+                Desk Study No. 04
+              </small>
+            </div>
+            <p class="desk-quote" id="heroQuote">
+              “A good sheet of paper invites honesty before the nib even touches down.”
+            </p>
+            <div class="wax-seal" id="heroSeal">AF</div>
+          </div>
+          <div class="swatch-row">
+            <span style="font-size:0.86rem;color:var(--ink-muted);font-weight:600;">Switch Ink Mood:</span>
+            <div class="swatches" id="heroSwatches">
+              <button type="button" class="swatch active" data-color="#9e3b2b" data-quote="“A good sheet of paper invites honesty before the nib even touches down.”" style="background:#9e3b2b;" aria-label="Terracotta Ink"></button>
+              <button type="button" class="swatch" data-color="#2f4f46" data-quote="“Quiet mornings, warm brass, and pages left intentionally blank.”" style="background:#2f4f46;" aria-label="Pine Ink"></button>
+              <button type="button" class="swatch" data-color="#1f2933" data-quote="“Structure is freedom when every margin has a purpose.”" style="background:#1f2933;" aria-label="Iron Gall Ink"></button>
+              <button type="button" class="swatch" data-color="#b08d57" data-quote="“Save the envelopes worth keeping; seal the rest in gold.”" style="background:#b08d57;" aria-label="Brass Ink"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Stationery Catalog</h2>
+            <p>Filter by category, search by material, or sort by price to curate your desk.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" id="categoryTabs">
+            <button type="button" class="filter-btn active" data-cat="all">All Goods</button>
+            <button type="button" class="filter-btn" data-cat="notebooks">Notebooks</button>
+            <button type="button" class="filter-btn" data-cat="pens">Pens & Ink</button>
+            <button type="button" class="filter-btn" data-cat="seals">Wax & Seals</button>
+            <button type="button" class="filter-btn" data-cat="desk">Desk Objects</button>
+          </div>
+
+          <div class="catalog-controls">
+            <input type="search" id="searchInput" placeholder="Search items (e.g., brass, grid)..." />
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Craft Banner -->
+    <section id="craft">
+      <div class="container">
+        <div class="craft-banner">
+          <div class="craft-item">
+            <h3>Lay-Flat Smyth Binding</h3>
+            <p>Thread-sewn signatures open completely flat at 180 degrees so left- and right-handed writers never fight the spine.</p>
+          </div>
+          <div class="craft-item">
+            <h3>Zero Feathering Coatings</h3>
+            <p>Calendered cotton and Japanese blend sheets resist bleed-through from broad nibs, rollerballs, and archival fineliners.</p>
+          </div>
+          <div class="craft-item">
+            <h3>Plastic-Free Packaging</h3>
+            <p>Every parcel is wrapped in recycled kraft tissue, sealed with botanical twine, and stamped with batch provenance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Paper Lab -->
+    <section id="paper-lab">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Interactive Paper & Ruling Lab</h2>
+            <p>Adjust paper weight (GSM), line spacing, and ink tint to preview how your notes behave.</p>
+          </div>
+        </div>
+
+        <div class="paper-lab">
+          <div>
+            <div class="range-group">
+              <label for="gsmSlider">
+                <span>Paper Weight</span>
+                <span id="gsmValue">120 GSM</span>
+              </label>
+              <input type="range" id="gsmSlider" min="80" max="220" step="10" value="120" />
+            </div>
+
+            <div class="range-group">
+              <label for="spacingSlider">
+                <span>Line Spacing</span>
+                <span id="spacingValue">1.7x</span>
+              </label>
+              <input type="range" id="spacingSlider" min="1.3" max="2.4" step="0.1" value="1.7" />
+            </div>
+
+            <div class="field">
+              <label for="rulingSelect">Page Ruling</label>
+              <select id="rulingSelect">
+                <option value="dots">5mm Dot Grid</option>
+                <option value="ruled">College Ruled</option>
+                <option value="blank">Blank Archival</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="paper-sample" id="paperSample">
+            <h4>Weekly Ledger & Drafts</h4>
+            <p id="sampleText">
+              Tuesday evening: finalize campaign UTM links, test fountain pen shading on cotton rag,
+              and archive three rough sketches for the spring correspondence suite.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick answers about refills, international dispatch, and custom monogramming.</p>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Are your fountain pens compatible with standard international converters?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. Every Atelier Folio fountain pen ships with a threaded converter and accepts standard short or long cartridges.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Can I order custom brass wax seal dies for studios or weddings?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Yes, vector crests and monograms are CNC-engraved on 25mm or 30mm solid brass heads with a 10-day turnaround.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Do you offer wholesale or classroom stationery packs?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              We provide tiered studio packs starting at 15 units. Use the inquiry form below with your estimated quantity.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Inquiries -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Studio Inquiries & Dispatch</h2>
+            <p>Request a paper swatch book, ask about custom embossing, or join our seasonal release list.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 style="font-family:var(--font-serif);font-size:1.7rem;margin-bottom:10px;">Visit the Bindery</h3>
+            <p style="color:var(--ink-muted);margin-bottom:16px;">
+              Open Tuesday through Saturday, 10:00 AM – 6:00 PM for nib testing and custom embossing.
+            </p>
+            <ul style="list-style:none;display:grid;gap:10px;font-size:0.92rem;">
+              <li><strong>Address:</strong> 48 Chancery Lane, Paper Quarter</li>
+              <li><strong>Email:</strong> hello@atelierfolio.example</li>
+              <li><strong>Promo Code:</strong> <code>FOLIO10</code> (10% off)</li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="inquiryForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" placeholder="Clara Lindqvist" required />
+              </div>
+              <div class="field">
+                <label for="senderEmail">Email Address</label>
+                <input type="email" id="senderEmail" placeholder="clara@example.com" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="topicSelect">Topic</label>
+              <select id="topicSelect">
+                <option value="swatch">Swatch Book Request</option>
+                <option value="custom">Custom Wax Seal / Embossing</option>
+                <option value="wholesale">Wholesale / Studio Order</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="messageBox">Message</label>
+              <textarea id="messageBox" rows="4" placeholder="Tell us about your project or preferred paper weight..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+            <div class="form-status" id="formStatus" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Atelier Folio</h4>
+          <p style="font-size:0.9rem;color:rgba(223,213,197,0.8);">
+            Independent stationery house dedicated to archival paper, balanced instruments, and unhurried craft.
+          </p>
+        </div>
+        <div>
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#catalog">Cotton Notebooks</a></li>
+            <li><a href="#catalog">Fountain Pens</a></li>
+            <li><a href="#catalog">Wax Seal Kits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="#craft">Bookbinding</a></li>
+            <li><a href="#paper-lab">Paper Lab</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#contact">Custom Orders</a></li>
+            <li><a href="#" id="footerShareLink">Copy Tracked Link</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="yearSpan"></span> Atelier Folio. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 & jQuery</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Backdrop & Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head">
+      <h3>Your Bag</h3>
+      <button type="button" id="closeCartBtn" style="font-size:1.5rem;" aria-label="Close bag">×</button>
+    </div>
+    <div class="drawer-items" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (try FOLIO10)" />
+        <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Apply</button>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.92rem;">
+        <span>Discount</span>
+        <span id="discountAmount">$0.00</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px;font-weight:700;font-size:1.08rem;">
+        <span>Subtotal</span>
+        <span id="subtotalAmount">$0.00</span>
+      </div>
+      <button type="button" class="btn btn-primary" id="checkoutBtn" style="width:100%;">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quickViewModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">×</button>
+      <div class="product-meta" id="modalCategory"></div>
+      <h3 class="product-title" id="modalTitle" style="font-size:2rem;margin:6px 0 10px;"></h3>
+      <p class="product-desc" id="modalDesc" style="margin-bottom:16px;"></p>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <strong class="price" id="modalPrice" style="font-size:1.35rem;"></strong>
+        <button type="button" class="btn btn-primary" id="modalAddBtn">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toastBox" role="status"></div>
+
+  <script>
+    (function () {
+      const PRODUCTS = [
+        {
+          id: "nb-01",
+          title: "Kyoto Dot Folio A5",
+          category: "notebooks",
+          badge: "Bestseller",
+          glyph: "A5",
+          tint: "#efe6d5",
+          price: 28,
+          desc: "192 numbered pages of 120gsm archival cream paper with ribbon marker and lay-flat spine."
+        },
+        {
+          id: "pen-01",
+          title: "Brass Architect Fountain Pen",
+          category: "pens",
+          badge: "Limited",
+          glyph: "EF",
+          tint: "#e6ebe8",
+          price: 64,
+          desc: "Balanced solid-brass barrel paired with a German steel extra-fine nib for crisp technical notes."
+        },
+        {
+          id: "seal-01",
+          title: "Botanical Wax Seal Kit",
+          category: "seals",
+          badge: "Gift Pick",
+          glyph: "W",
+          tint: "#f3e3df",
+          price: 36,
+          desc: "Includes a removable brass stamp head, melting spoon, wickless tealight, and 60 sealing beads."
+        },
+        {
+          id: "desk-01",
+          title: "Weighted Brass Ruler 15cm",
+          category: "desk",
+          badge: "Studio",
+          glyph: "15",
+          tint: "#ece6da",
+          price: 22,
+          desc: "Etched millimeter and inch graduations with a cork backing that grips drafting sheets cleanly."
+        },
+        {
+          id: "nb-02",
+          title: "Cotton Correspondence Deck",
+          category: "notebooks",
+          badge: "New",
+          glyph: "24",
+          tint: "#f4efe6",
+          price: 32,
+          desc: "24 flat note cards and matching deckle-edge envelopes pressed on 300gsm cotton rag."
+        },
+        {
+          id: "pen-02",
+          title: "Iron Gall Ink Bottle 50ml",
+          category: "pens",
+          badge: "Archival",
+          glyph: "50",
+          tint: "#e3e8ec",
+          price: 24,
+          desc: "Water-resistant slate-black ink formulated with subtle shading for journals and signatures."
+        }
+      ];
+
+      let state = {
+        category: "all",
+        search: "",
+        sort: "featured",
+        cart: [],
+        discountRate: 0,
+        activeModalId: null
+      };
+
+      function showToast(msg) {
+        const toast = document.getElementById("toastBox");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+      }
+
+      function formatMoney(num) {
+        return "$" + Number(num).toFixed(2);
+      }
+
+      function getFilteredProducts() {
+        return PRODUCTS
+          .filter((item) => {
+            const matchCat = state.category === "all" || item.category === state.category;
+            const q = state.search.trim().toLowerCase();
+            const matchSearch =
+              !q ||
+              item.title.toLowerCase().includes(q) ||
+              item.desc.toLowerCase().includes(q) ||
+              item.category.toLowerCase().includes(q);
+            return matchCat && matchSearch;
+          })
+          .sort((a, b) => {
+            if (state.sort === "price-asc") return a.price - b.price;
+            if (state.sort === "price-desc") return b.price - a.price;
+            if (state.sort === "name-asc") return a.title.localeCompare(b.title);
+            return 0;
+          });
+      }
+
+      function renderProducts() {
+        const grid = document.getElementById("productGrid");
+        const items = getFilteredProducts();
+
+        if (!items.length) {
+          grid.innerHTML = `<p style="grid-column:1/-1;color:var(--ink-muted);padding:20px 0;">No stationery pieces match your filter.</p>`;
+          return;
+        }
+
+        grid.innerHTML = items
+          .map(
+            (p) => `
+          <article class="product-card" data-id="${p.id}">
+            <div class="product-thumb" style="background:${p.tint};">
+              <span class="product-badge">${p.badge}</span>
+              <span class="product-glyph">${p.glyph}</span>
+            </div>
+            <div class="product-body">
+              <span class="product-meta">${p.category}</span>
+              <h3 class="product-title">${p.title}</h3>
+              <p class="product-desc">${p.desc}</p>
+              <div class="product-footer">
+                <span class="price">${formatMoney(p.price)}</span>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-outline btn-sm quick-view-btn" data-id="${p.id}">View</button>
+                  <button type="button" class="btn btn-primary btn-sm add-cart-btn" data-id="${p.id}">Add</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `
+          )
+          .join("");
+      }
+
+      function addToCart(productId) {
+        const product = PRODUCTS.find((p) => p.id === productId);
+        if (!product) return;
+
+        const existing = state.cart.find((c) => c.id === productId);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          state.cart.push({ ...product, qty: 1 });
+        }
+        renderCart();
+        showToast(`${product.title} added to bag.`);
+      }
+
+      function updateQty(productId, delta) {
+        const idx = state.cart.findIndex((c) => c.id === productId);
+        if (idx === -1) return;
+        state.cart[idx].qty += delta;
+        if (state.cart[idx].qty <= 0) {
+          state.cart.splice(idx, 1);
+        }
+        renderCart();
+      }
+
+      function renderCart() {
+        const container = document.getElementById("cartItems");
+        const countEl = document.getElementById("cartCount");
+        const discountEl = document.getElementById("discountAmount");
+        const subtotalEl = document.getElementById("subtotalAmount");
+
+        const totalQty = state.cart.reduce((sum, item) => sum + item.qty, 0);
+        const rawTotal = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        const discount = rawTotal * state.discountRate;
+        const subtotal = Math.max(0, rawTotal - discount);
+
+        countEl.textContent = String(totalQty);
+        discountEl.textContent = "-" + formatMoney(discount);
+        subtotalEl.textContent = formatMoney(subtotal);
+
+        if (!state.cart.length) {
+          container.innerHTML = `<p style="color:var(--ink-muted);font-size:0.92rem;">Your bag is currently empty.</p>`;
+          return;
+        }
+
+        container.innerHTML = state.cart
+          .map(
+            (item) => `
+          <div class="cart-item">
+            <div class="cart-item-top">
+              <span>${item.title}</span>
+              <span>${formatMoney(item.price * item.qty)}</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.82rem;color:var(--ink-muted);">${formatMoney(item.price)} each</span>
+              <div class="qty-controls">
+                <button type="button" class="qty-btn dec-btn" data-id="${item.id}">−</button>
+                <span style="font-size:0.9rem;min-width:18px;text-align:center;">${item.qty}</span>
+                <button type="button" class="qty-btn inc-btn" data-id="${item.id}">+</button>
+              </div>
+            </div>
+          </div>
+        `
+          )
+          .join("");
+      }
+
+      function openCart() {
+        document.getElementById("drawerBackdrop").style.display = "block";
+        document.getElementById("cartDrawer").classList.add("open");
+      }
+
+      function closeCart() {
+        document.getElementById("cartDrawer").classList.remove("open");
+        document.getElementById("drawerBackdrop").style.display = "none";
+      }
+
+      function openQuickView(id) {
+        const product = PRODUCTS.find((p) => p.id === id);
+        if (!product) return;
+        state.activeModalId = id;
+        document.getElementById("modalCategory").textContent = product.category;
+        document.getElementById("modalTitle").textContent = product.title;
+        document.getElementById("modalDesc").textContent = product.desc;
+        document.getElementById("modalPrice").textContent = formatMoney(product.price);
+        document.getElementById("quickViewModal").classList.add("open");
+      }
+
+      function closeQuickView() {
+        document.getElementById("quickViewModal").classList.remove("open");
+        state.activeModalId = null;
+      }
+
+      function updatePaperSample() {
+        const gsm = Number(document.getElementById("gsmSlider").value);
+        const spacing = Number(document.getElementById("spacingSlider").value);
+        const ruling = document.getElementById("rulingSelect").value;
+        const sample = document.getElementById("paperSample");
+        const text = document.getElementById("sampleText");
+
+        document.getElementById("gsmValue").textContent = `${gsm} GSM`;
+        document.getElementById("spacingValue").textContent = `${spacing.toFixed(1)}x`;
+
+        text.style.lineHeight = String(spacing);
+        sample.style.borderWidth = gsm >= 180 ? "2px" : "1px";
+
+        if (ruling === "dots") {
+          sample.style.backgroundImage = "radial-gradient(rgba(31,41,51,0.22) 1px, transparent 0)";
+          sample.style.backgroundSize = "18px 18px";
+        } else if (ruling === "ruled") {
+          sample.style.backgroundImage =
+            "repeating-linear-gradient(0deg, transparent, transparent 25px, rgba(31,41,51,0.14) 26px)";
+          sample.style.backgroundSize = "100% 26px";
+        } else {
+          sample.style.backgroundImage = "none";
+        }
+      }
+
+      function copyUtmLink() {
+        const base = window.location.href.split("?")[0];
+        const tracked = `${base}?utm_source=share&utm_medium=social&utm_campaign=atelier_folio`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(tracked).catch(() => {});
+        }
+        showToast("Copied UTM share link to clipboard.");
+      }
+
+      // Initialize UI
+      document.getElementById("yearSpan").textContent = String(new Date().getFullYear());
+      renderProducts();
+      renderCart();
+      updatePaperSample();
+
+      // Event Delegation (Vanilla + jQuery enhancements)
+      document.addEventListener("click", (e) => {
+        if (e.target.matches(".add-cart-btn")) {
+          addToCart(e.target.dataset.id);
+        } else if (e.target.matches(".quick-view-btn")) {
+          openQuickView(e.target.dataset.id);
+        } else if (e.target.matches(".inc-btn")) {
+          updateQty(e.target.dataset.id, 1);
+        } else if (e.target.matches(".dec-btn")) {
+          updateQty(e.target.dataset.id, -1);
+        }
+      });
+
+      document.getElementById("openCartBtn").addEventListener("click", openCart);
+      document.getElementById("closeCartBtn").addEventListener("click", closeCart);
+      document.getElementById("drawerBackdrop").addEventListener("click", closeCart);
+      document.getElementById("closeModalBtn").addEventListener("click", closeQuickView);
+      document.getElementById("modalAddBtn").addEventListener("click", () => {
+        if (state.activeModalId) {
+          addToCart(state.activeModalId);
+          closeQuickView();
+        }
+      });
+
+      document.getElementById("applyPromoBtn").addEventListener("click", () => {
+        const code = document.getElementById("promoInput").value.trim().toUpperCase();
+        if (code === "FOLIO10") {
+          state.discountRate = 0.1;
+          renderCart();
+          showToast("Promo FOLIO10 applied (10% off).");
+        } else {
+          state.discountRate = 0;
+          renderCart();
+          showToast("Unknown code. Try FOLIO10.");
+        }
+      });
+
+      document.getElementById("checkoutBtn").addEventListener("click", () => {
+        if (!state.cart.length) {
+          showToast("Add an item before checking out.");
+          return;
+        }
+        state.cart = [];
+        state.discountRate = 0;
+        renderCart();
+        closeCart();
+        showToast("Demo order placed. Thank you for visiting Atelier Folio!");
+      });
+
+      document.getElementById("shareUtmBtn").addEventListener("click", copyUtmLink);
+      document.getElementById("footerShareLink").addEventListener("click", (e) => {
+        e.preventDefault();
+        copyUtmLink();
+      });
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        state.search = e.target.value;
+        renderProducts();
+      });
+
+      document.getElementById("sortSelect").addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        renderProducts();
+      });
+
+      document.getElementById("gsmSlider").addEventListener("input", updatePaperSample);
+      document.getElementById("spacingSlider").addEventListener("input", updatePaperSample);
+      document.getElementById("rulingSelect").addEventListener("change", updatePaperSample);
+
+      document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("senderName").value.trim();
+        const email = document.getElementById("senderEmail").value.trim();
+        const msg = document.getElementById("messageBox").value.trim();
+        const status = document.getElementById("formStatus");
+
+        if (!name || !email || !msg) {
+          status.style.color = "#9e3b2b";
+          status.textContent = "Please complete all required fields.";
+          return;
+        }
+
+        status.style.color = "#2f4f46";
+        status.textContent = `Thanks, ${name} — your studio inquiry has been recorded locally.`;
+        e.target.reset();
+      });
+
+      // jQuery interactions
+      if (window.jQuery) {
+        $(function () {
+          $("#closeAnnouncement").on("click", function () {
+            $("#announcementBar").slideUp(200);
+          });
+
+          $("#mobileToggle").on("click", function () {
+            $("#navLinks").toggleClass("open");
+          });
+
+          $("#categoryTabs").on("click", ".filter-btn", function () {
+            $("#categoryTabs .filter-btn").removeClass("active");
+            $(this).addClass("active");
+            state.category = $(this).data("cat");
+            renderProducts();
+          });
+
+          $("#heroSwatches").on("click", ".swatch", function () {
+            $("#heroSwatches .swatch").removeClass("active");
+            $(this).addClass("active");
+            const color = $(this).data("color");
+            const quote = $(this).data("quote");
+            $("#heroSeal").css("background", color);
+            $("#heroQuote").fadeOut(140, function () {
+              $(this).html(quote).fadeIn(180);
+            });
+          });
+
+          $(".faq-question").on("click", function () {
+            const $answer = $(this).next(".faq-answer");
+            const isOpen = $answer.is(":visible");
+            $(".faq-answer").slideUp(180);
+            $(".faq-question span").text("+");
+            if (!isOpen) {
+              $answer.slideDown(200);
+              $(this).find("span").text("−");
+            }
+          });
+
+          $(window).on("scroll", function () {
+            $("#siteHeader").toggleClass("scrolled", $(this).scrollTop() > 16);
+          });
+        });
+      }
+    })();
+  </script>
+</body>
 </html>
+
